@@ -1,5 +1,10 @@
 # Codigo-PID — DC Motor Speed PID Controller (Arduino)
 
+[![CI](https://github.com/Azmen1/Codigo-PID/actions/workflows/ci.yml/badge.svg)](https://github.com/Azmen1/Codigo-PID/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/Azmen1/Codigo-PID)](https://github.com/Azmen1/Codigo-PID/releases)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+![Platform](https://img.shields.io/badge/Platform-Arduino%20Uno%20(AVR)-00979D?logo=arduino&logoColor=white)
+
 Closed-loop PID controller for DC motor angular velocity (`rad/s`) using **hybrid M/T encoder measurement**, designed for Arduino boards (e.g., Arduino Uno).
 
 ## Pinout
@@ -12,6 +17,10 @@ Closed-loop PID controller for DC motor angular velocity (`rad/s`) using **hybri
 | `IN2` | `5` | Direction 2 |
 
 > **Hardware note:** if using a **DRV8833** driver, tie `nSLEEP` `HIGH` and drive PWM on `IN1`/`IN2` using Arduino Uno PWM-capable pins (`3, 5, 6, 9, 10, 11`).
+
+<p align="center">
+  <img src="docs/wiring.svg" alt="Codigo-PID Arduino Uno wiring diagram" width="760" />
+</p>
 
 ## Implemented Features
 
